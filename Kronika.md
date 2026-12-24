@@ -218,7 +218,7 @@ Czyi to byli żołnierze? Granat, naboje, kompas i sześć monet, kopiejek, wsk
 
 ### Konie i pies
 
-Dwa miesiące później Tomasz Szufrajda z Sieroczyna zorganizował rajd konny. Pojechały 23 osoby na osiemnastu koniach, lasami do Lipczynka, około czterdziestu kilometrów. Trzeciego dnia wrócili. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) W tym samym roku Kama, suczka owczarka podhalańskiego z Sieroczyna, zdobyła złoty medal na wystawie w Kościelisku pod Tatrami. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82454)
+W maju 2009 roku Tomasz Szufrajda z Sieroczyna zorganizował rajd konny. Pojechały 23 osoby na osiemnastu koniach, lasami do Lipczynka, około czterdziestu kilometrów. Trzeciego dnia wrócili. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) W tym samym roku Kama, suczka owczarka podhalańskiego z Sieroczyna, zdobyła złoty medal na wystawie w Kościelisku pod Tatrami. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82454)
 
 ### „A gdzie to jest?”
 
