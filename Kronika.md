@@ -132,7 +132,11 @@ Wiadomość z Człuchowa w gazecie z Elbląga, październik 1890 roku. [38](
 
 ### Armaty koło szkoły
 
-14 i 15 września 1891 roku pod Człuchowem ćwiczyło wojsko. Artyleria przyjechała drogą od [Biskupnicy](https://adamzorib.github.io/biskupnica/) i ustawiła się niedaleko szkoły w Buschwinkel. Pilnował jej batalion strzelców. Pierwszy strzał oddał „nieprzyjaciel”. Zaraz odpowiedziały mu działa spod szkoły. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1/mode/1up)
+14 i 15 września 1891 roku pod Człuchowem ćwiczyło wojsko. Artyleria przyjechała drogą od [Biskupnicy](https://adamzorib.github.io/biskupnica/) i ustawiła się niedaleko szkoły w Buschwinkel. Pilnował jej batalion strzelców. Pierwszy strzał oddał „nieprzyjaciel”. Zaraz odpowiedziały mu działa spod szkoły. Na koniec zatrąbiono na zbiórkę. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1/mode/1up)
+
+![Ćwiczenia pod Człuchowem](assets/manewry1891.webp)
+
+Wiadomość z gazety z 18 września 1891 roku. W środku artyleria staje „niedaleko szkoły w Buschwinkel”. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1/mode/1up)
 
 ### Radny i cielę
 
@@ -192,7 +196,7 @@ W 1973 roku gazeta opisała kłopot rolnika Wilczka z Człuchowa. Na jego pol
 
 ### Zwierzyniec przy stacji
 
-Przy drodze krajowej, niedaleko wsi, właściciele stacji paliw Canpol założyli mały ogród zoologiczny. W 2000 roku żył tam bocian z jednym okiem i złamanym skrzydłem. Młodą lisicę przyniósł nadleśniczy, a wiewiórkę Filipka dzieci z kolonii. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Przed Bożym Narodzeniem przyjechały z Oliwy dwa niedźwiedzie himalajskie, Małgosia i Wojtek. Tamten ogród nie miał dla nich miejsca. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+Niedaleko wsi właściciele stacji paliw Canpol założyli mały ogród zoologiczny. W 2000 roku żył tam bocian z jednym okiem i złamanym skrzydłem. Młodą lisicę przyniósł nadleśniczy, a wiewiórkę Filipka dzieci z kolonii. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Przed Bożym Narodzeniem przyjechały z Oliwy dwa niedźwiedzie himalajskie, Małgosia i Wojtek. Tamten ogród nie miał dla nich miejsca. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
 ### Sosny
 
@@ -503,8 +507,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 18. [E. Huhn, leksykon topograficzny, 1845](https://www.digitale-sammlungen.de/de/view/bsb11416179?page=942) · DE  
    Abbau, 2 domy i 16 mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
 
-19. [Königlich Preußischer Staats-Anzeiger, lista strat z 28 VII 1866](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156) · DE  
-   Fizylier Christian Schnick z Buschwinkel, lekko ranny. — Odczyt ze skanu · XII 2026
+19. [Königlich Preußischer Staats-Anzeiger, 1866, dodatek do nr 184: lista strat](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156) · DE  
+   8. pomorski pułk piechoty nr 61, bitwa pod Sadową 3 VII 1866. Christian Schnick z Buschwinkel, 12. kompania, lekko ranny. — Odczyt ze skanu · XII 2026
 
 20. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868, s. 128–129, nr 39](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) · DE  
    Kolonia miejska: 93 budynki, 39 domów, 321 mieszkańców. — Odczyt ze skanu · XII 2026
@@ -578,8 +582,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 43. [Ogłoszenie urzędowe, 1898](https://archive.org/details/pbc.gda.pl.Nr_030_73075) · DE  
    Mathilde Berg z „Abbau Schlochau (Buschwinkel)”, umowa małżeńska. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Dziennik urzędowy poczty, 1899](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=376) · DE  
-   Punkt pocztowy w Buschwinkel zamknięty 25 IX 1899. — Tekst rozpoznany maszynowo · XII 2026
+44. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1899](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=376) · DE  
+   Ogłoszenie poczty z 25 IX 1899: punkt pocztowy w Buschwinkel jest zamknięty. — Tekst rozpoznany maszynowo · XII 2026
 
 45. [Der Gesellige (Grudziądz) nr 277, XI 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521) · DE  
    Isbahner ponownie w radzie; suka leśnika karmiła cielę. — Tekst rozpoznany maszynowo · XII 2026
