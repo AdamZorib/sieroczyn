@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Przed wsią · Ludzie, którzy byli tu pierwsi
 
-Sieroczyn leży pod lasem, około trzech kilometrów na zachód od Człuchowa. Do 1945 roku nazywał się Buschwinkel. To młoda wieś, ale na jej polach ludzie mieszkali już w epoce kamienia. [7](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) [15](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1928-13.8745375)
+Sieroczyn leży pod lasem, około trzech kilometrów na zachód od [Człuchowa](https://adamzorib.github.io/czluchow/). Do 1945 roku nazywał się Buschwinkel. To młoda wieś, ale na jej polach ludzie mieszkali już w epoce kamienia. [7](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) [15](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1928-13.8745375)
 
 ### Topór
 
@@ -413,7 +413,7 @@ Stąd drogą przez las przyjechały armaty w 1891 roku. [39](https://archive.o
 
 Stamtąd na manewrach nadchodziła „nieprzyjacielska” piechota. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1/mode/1up)
 
-**Kroniki okolicy** [Kołdowo](https://adamzorib.github.io/koldowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Kołdowo](https://adamzorib.github.io/koldowo/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer przez rozrzuconą wieś
 
