@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Przed wsią · Ludzie, którzy byli tu pierwsi
 
-Sieroczyn leży pod lasem, około trzech kilometrów na zachód od [Człuchowa](https://adamzorib.github.io/czluchow/). Do 1945 roku nazywał się Buschwinkel. To młoda wieś, ale na jej polach ludzie mieszkali już w epoce kamienia. [7](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) [15](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1928-13.8745375)
+Sieroczyn leży pod lasem, około trzech kilometrów na zachód od Człuchowa. Do 1945 roku nazywał się Buschwinkel. To młoda wieś, ale na jej polach ludzie mieszkali już w epoce kamienia. [7](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) [15](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1928-13.8745375)
 
 ### Topór
 
@@ -18,13 +18,17 @@ Dwie duże urny z Buschwinkel trafiły jeszcze dalej, do zbioru w Insterburgu 
 
 ### Gospodarz zaprasza muzeum
 
-Gospodarz nazywał się Isbaner. W 1882 roku podarował muzeum w Gdańsku kamień wydrążony jak niecka. Dawni mieszkańcy tarli na nim ziarno. [11](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=326) W 1891 roku razem z rektorem Nauckiem, kierownikiem szkoły w Człuchowie, zaprosił do siebie dyrektora muzeum, Hugona Conwentza. Latem Conwentz otworzył kilka grobów na jego polu. Było w nich dwanaście glinianych naczyń, zdobionych na różne sposoby. Isbaner oddał je muzeum. [13](https://www.digitale-sammlungen.de/de/view/bsb11480794?page=285)
+Gospodarz nazywał się Isbaner. W 1882 roku podarował muzeum w Gdańsku kamień wydrążony jak niecka. Dawni mieszkańcy tarli na nim ziarno. [11](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=326) Na początku czerwca 1891 roku trafił u siebie na stary grób. Szukano dalej i znaleziono ich dużo więcej. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.135.11570248/page/n1) Isbaner i rektor Nauck, kierownik szkoły w Człuchowie, zaprosili dyrektora muzeum, Hugona Conwentza. [13](https://www.digitale-sammlungen.de/de/view/bsb11480794?page=285) 8 i 9 czerwca Conwentz otworzył kilka grobów na polu Isbanera. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.135.11570248/page/n1) Było w nich dwanaście glinianych naczyń, zdobionych na różne sposoby. Isbaner oddał je muzeum. [13](https://www.digitale-sammlungen.de/de/view/bsb11480794?page=285)
 
 ![Dwanaście naczyń dla muzeum](assets/groby1892.webp)
 
 Sprawozdanie muzeum w Gdańsku. W środku nazwiska Naucka i Isbanera. [13](https://www.digitale-sammlungen.de/de/view/bsb11480794?page=285)
 
 Były to groby skrzynkowe, obłożone kamiennymi płytami. [13](https://www.digitale-sammlungen.de/de/view/bsb11480794?page=285) W 1882 roku Conwentz znał już takie groby tutaj i w sąsiednim [Kołdowie](https://adamzorib.github.io/koldowo/#groby). [12](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=324) W 1893 roku rektor Nauck przekazał muzeum jeszcze jedną rzecz: młot z ostrzem, zrobiony z jeleniego poroża. Leżał pod fundamentem domu w Buschwinkel. [14](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=316)
+
+![Wiadomość o grobach](assets/wiadomosc1891.webp)
+
+Gazeta z Elbląga, 13 czerwca 1891 roku. Nazwisko gospodarza wydrukowano z błędem. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.135.11570248/page/n1)
 
 W 1931 roku powiatowy kalendarz pokazał na zdjęciu „motykę z poroża” znalezioną w Buschwinkel. [53](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/78/) Czy to ten sam przedmiot pod inną nazwą, nie wiemy.
 
@@ -92,7 +96,7 @@ Dzieci chodziły na początku do szkoły w mieście. [21](https://archive.org/d
 
 W listopadzie 1875 roku posadę na stałe dostał tu nauczyciel Semrau, katolik. [24](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=62) Paul Semrau, najpewniej jego syn, urodził się w Buschwinkel w 1880 roku. Dwadzieścia lat później zdał maturę w Chojnicach. [25](https://archive.org/details/kpbc.umk.pl.586_konitz_konigliches_1900_001_211661)
 
-W 1887 roku uczył tu Leo Esch, urodzony w 1863 roku. Miał w jednej klasie dziewięćdziesięcioro dzieci. Szkołą opiekowało się miasto. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Nauczyciele nie zostawali długo. Gazety i urzędowe pisma ogłaszały wolną posadę w 1886, 1892 i 1910 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=225) [41](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=220) [50](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_026_165051)
+W 1887 roku uczył tu Leo Esch, urodzony w 1863 roku. Miał w jednej klasie dziewięćdziesięcioro dzieci. Szkołą opiekowało się miasto. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później nauczycielem był Rochmel. W lipcu 1890 roku mówił kolegom w Człuchowie, jak na lekcjach historii pokazywać, że władcy dbali o robotników, i budzić przez to patriotyzm. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_156_232199/page/n4) Nauczyciele nie zostawali długo. Gazety i urzędowe pisma ogłaszały wolną posadę w 1886, 1892 i 1910 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=225) [41](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=220) [50](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_026_165051)
 
 ### Kartka na drzewie
 
@@ -152,6 +156,18 @@ W tej samej wiadomości o wyborach z 1899 roku jest coś jeszcze. Leśnik mi
 
 We wrześniu 1899 roku poczta ogłosiła, że zamknęła we wsi mały punkt pocztowy. [45](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=376) W lutym następnego roku na łące w Buschwinkel zamarzł Rost, dziewiętnastoletni szewc, który szedł z listami w zastępstwie. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up) [48](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_043_163308/page/n2/mode/1up) Całą jego drogę opisuje [kronika Ględowa](https://adamzorib.github.io/gledowo/#listonosz).
 
+### Powrót z leśnej zabawy
+
+W niedzielę 10 czerwca 1900 roku stowarzyszenie kupców bawiło się w „leśnej idylli Buschwinkel”. Tak napisała gazeta. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_135_260242/page/n1) Najpewniej chodzi o naszą wieś, bo spis z tego samego roku nie zna w całej prowincji innego Buschwinkel. [75](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=43)
+
+Tego popołudnia w Chojnicach tłum napadł na synagogę. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_135_260242/page/n1) W marcu zamordowano tam ucznia gimnazjum. Sprawcy nie znaleziono, a po okolicy krążyło kłamstwo, że zabili go Żydzi. Opowiadamy o tym w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#zydzi). Około wpół do dziesiątej wieczorem przyjechało wojsko. Robert Bernatzki, asystent przy budowie kolei, wracał z zabawy i o niczym nie wiedział. Szedł do domu z ciężarną żoną i technikiem budowlanym Frostem, którego gazeta nazywa jego ojcem. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_135_260242/page/n1)
+
+![„Waldidyll Buschwinkel”](assets/zabawa1900.webp)
+
+Relacja o powrocie z leśnej zabawy do Chojnic, 13 czerwca 1900 roku. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_135_260242/page/n1)
+
+Żołnierze uderzyli kobietę kolbami, aż upadła. Frost się oburzył i też dostał. Zakrwawiony musiał iść do lekarza. Drugi korespondent tej samej gazety napisał, najpewniej o niej, że zachorowała ze strachu. Zapewniał jednak, że poważnych obrażeń nie było. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_135_260242/page/n1)
+
 ## 1918–1945 · Mała szkoła i koniec wojny
 
 ### Trzydzieścioro sześcioro dzieci
@@ -169,6 +185,8 @@ Mapa z 1935 roku pokazuje, że wieś nie miała środka. Zagrody stały daleko
 O latach 1933–1945 nie znaleźliśmy prawie nic. Rozdział o Buschwinkel napisał M. Vollack w książce o powiecie, wydanej w Kilonii w 1974 roku. [54](https://www.digitale-sammlungen.de/de/view/bsb00096715?page=361) Nie mieliśmy jej w rękach.
 
 ### 24 lutego 1945
+
+Na powojennej liście zaginionych niemieckiego Czerwonego Krzyża są dwie osoby z dopiskiem „Buschwinkel, styczeń 1945”. Jedna to Franz Wolff ze wsi. Miał siedemnaście lat, osiemnaste urodziny wypadały mu 20 lutego. Druga to Ernst Gruber, dojarz z Prus Wschodnich, wtedy żołnierz. Przy nim nie dopisano, o które Buschwinkel chodzi, ale najpewniej o to samo. [76](https://archive.org/details/xa-vermiss_20260918_1511) Co się z nimi stało, lista nie mówi.
 
 Według gazety z 1970 roku Sieroczyn zajęła 24 lutego 1945 roku radziecka 19. Armia. Do pobliskiego Człuchowa weszła trzy dni później. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -201,6 +219,12 @@ W 1973 roku gazeta opisała kłopot rolnika Wilczka z Człuchowa. Na jego pol
 ### Zwierzyniec przy stacji
 
 Niedaleko wsi właściciele stacji paliw Canpol założyli mały ogród zoologiczny. W 2000 roku żył tam bocian z jednym okiem i złamanym skrzydłem. Młodą lisicę przyniósł nadleśniczy, a wiewiórkę Filipka dzieci z kolonii. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Przed Bożym Narodzeniem przyjechały z Oliwy dwa niedźwiedzie himalajskie, Małgosia i Wojtek. Tamten ogród nie miał dla nich miejsca. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+
+### Buszewo jest nadal
+
+Wieś przestała się nazywać Buszewo w 1950 roku. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Tę samą nazwę nosi jednak jezioro tuż obok. Ma nieco ponad osiem hektarów i jest płytkie. W najgłębszym miejscu ma około 1,8 metra. W 2006 roku gazeta pisała, że żyją w nim karpie do dziesięciu kilogramów. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81624)
+
+Od strony Sieroczyna nie wolno było wtedy łowić. Brzeg jest tam zamulony, a ryby miały mieć spokój. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81624) Na jeziorze żyły też bobry. Jedna rodzina mieszkała tu od około trzech lat. Najpewniej przywędrowała z jeziora Krępsko. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
 ### Sosny
 
@@ -268,9 +292,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 X 1889** — Sąd i dwie krowy na miejskiej łące. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85214)
 
+**VII 1890** — Nauczyciel Rochmel mówi kolegom o lekcjach historii. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_156_232199/page/n4)
+
 **14 X 1890** — Wóz gospodarza K. zabija cennego konia. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.8702961/page/n0/mode/1up)
 
-**Lato 1891** — Dwanaście naczyń z pola Isbanera. [13](https://www.digitale-sammlungen.de/de/view/bsb11480794?page=285)
+**8–9 VI 1891** — Conwentz otwiera groby na polu Isbanera. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.135.11570248/page/n1)
 
 **14–15 IX 1891** — Artyleria koło szkoły. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1/mode/1up)
 
@@ -281,6 +307,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 XI 1899** — Isbaner znów w radzie miasta. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521)
 
 **16 II 1900** — Na łące zamarza listonosz Rost. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
+
+**10 VI 1900** — Zabawa kupców i powrót do Chojnic, gdzie stoi wojsko. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_135_260242/page/n1)
 
 **1927** — W szkole jest 36 dzieci. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
@@ -301,6 +329,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 VII 1992** — Miasto dostaje 74 hektary z pól wsi. [1](https://pl.wikipedia.org/wiki/Sieroczyn)
 
 **XII 2000** — Przyjeżdżają niedźwiedzie Małgosia i Wojtek. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+
+**2006** — Bobry na jeziorze Buszewo. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
 **V 2002** — Znak z nazwą miasta przesuwa się w stronę wsi. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
 
@@ -341,6 +371,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Leo Esch** — nauczyciel, 1887 rok
 
+**Rochmel** — nauczyciel, 1890 rok
+
 **Henriette Gast** — zamarzła w 1885 roku, miała 86 lat
 
 **August Fedtke** — gospodarz, właściciel konia bez ogona
@@ -354,6 +386,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **August Isbaner** — radny miasta, wybrany ponownie w 1899 roku
 
 **Rost** — szewc zastępujący listonosza, zamarzł w 1900 roku
+
+**Franz Wolff** — siedemnastolatek ze wsi, zaginiony w styczniu 1945 roku
 
 **Wilczek** — rolnik z Człuchowa, któremu radzono budowę we wsi, 1973 rok
 
@@ -669,6 +703,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 71. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+72. [Altpreussische Zeitung, Elbląg, 13 VI 1891, nr 135](https://archive.org/details/dlibra.bibliotekaelblaska.pl.135.11570248/page/n1) · DE  
+   Wiadomość z Człuchowa z 10 czerwca: gospodarz z Buschwinkel odkrył grób, a profesor Conwentz „przedwczoraj i wczoraj” wydobywał groby. Nazwisko z błędem druku: Isbauer. — Odczyt ze skanu · XII 2026
+
+73. [Der Gesellige, Graudenz, 8 VII 1890, nr 156](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_156_232199/page/n4) · DE  
+   Powiatowa konferencja nauczycieli w Człuchowie: Rochmel z Buschwinkel mówi o lekcjach historii. — Odczyt ze skanu · XII 2026
+
+74. [Der Gesellige, Graudenz, 13 VI 1900, nr 135](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_135_260242/page/n1) · DE  
+   Korespondencja z Chojnic: rodzina wracająca z zabawy stowarzyszenia kupców „z leśnej idylli Buschwinkel” pobita przez żołnierzy. — Odczyt ze skanu · XII 2026
+
+75. [Verzeichniss sämmtlicher Ortschaften in der Provinz Westpreussen, 1900](https://www.digitale-sammlungen.de/de/view/bsb00072045?page=43) · DE  
+   Alfabetyczny spis wszystkich miejscowości prowincji: jedno Buschwinkel, powiat Schlochau. — Odczyt ze skanu · XII 2026
+
+76. [Lista zaginionych niemieckiego Czerwonego Krzyża, tom XA, front wschodni, styczeń 1945](https://archive.org/details/xa-vermiss_20260918_1511) · DE  
+   Franz Wolff, ur. 20 II 1927, i dojarz Ernst Gruber, ur. 4 V 1908: przy obu miejsce Buschwinkel, styczeń 1945. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Dziennik Bałtycki, dodatek człuchowski, 14 VII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81624) · PL  
+   Opis jeziora Buszewo: 8 ha, do 1,8 m głębokości, karpie do 10 kg, zakaz łowienia od strony Sieroczyna. — Tekst rozpoznany maszynowo · XII 2026
+
+78. [Dziennik Bałtycki, dodatek człuchowski, 3 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) · PL  
+   Rodzina bobrów na jeziorze Buszewo, około 600 karpi wpuszczonych do wody. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
