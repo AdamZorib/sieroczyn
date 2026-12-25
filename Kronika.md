@@ -330,9 +330,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 2000** — Przyjeżdżają niedźwiedzie Małgosia i Wojtek. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
-**2006** — Bobry na jeziorze Buszewo. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
-
 **V 2002** — Znak z nazwą miasta przesuwa się w stronę wsi. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
+
+**2006** — Bobry na jeziorze Buszewo. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
 **VI 2008** — Nocuje Kozak Walery Popow. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82514)
 
