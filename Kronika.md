@@ -148,7 +148,7 @@ Wiadomość z gazety z 18 września 1891 roku. W środku artyleria staje „
 
 ### Radny i cielę
 
-August Isbaner z Buschwinkel zasiadał w radzie miasta. W 1899 roku wybrano go ponownie. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521) Pierwszy raz wszedł do rady najpewniej w 1887 roku. [31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84442) Hodował byki, a w 1897 roku dostał za nie 50 marek nagrody. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ten sam Isbaner, który oddał muzeum naczynia z grobów.
+August Isbaner z Buschwinkel zasiadał w radzie miasta. W 1899 roku wybrano go ponownie. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521) Pierwszy raz wszedł do rady najpewniej w 1887 roku. [31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84442) W 1895 roku zgłosił się do konkursu małych gospodarstw w powiecie. Nagrody nie dostał, miał tylko dostać od dwudziestu do trzydziestu marek na porządną gnojownię. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) Dwa lata później dostał 50 marek nagrody za byki. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ten sam Isbaner, który oddał muzeum naczynia z grobów.
 
 W tej samej wiadomości o wyborach z 1899 roku jest coś jeszcze. Leśnik miejski Schröder miał sukę, której szczenięta nie żyły. Przez cztery tygodnie karmiła cielę. Sama przychodziła do niego do obory. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521) Leśnik mieszkał gdzieś pod miastem. Czy akurat w Buschwinkel, gazeta nie pisze.
 
@@ -724,6 +724,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Dziennik Bałtycki, dodatek człuchowski, 3 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) · PL  
    Rodzina bobrów na jeziorze Buszewo, około 600 karpi wpuszczonych do wody. — Tekst rozpoznany maszynowo · XII 2026
+
+79. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
+   Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
