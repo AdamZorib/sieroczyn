@@ -178,7 +178,7 @@ Po Buschwinkel wieś miała jeszcze dwie nazwy. W urzędowym wykazie z kwietni
 
 Dziennik urzędowy ze Szczecina. W drugim wierszu kolejno: Buszewo, Sieroczyn, Buschwinkel. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
 
-Uwaga dla szukających: Schönwerder to nie Sieroczyn, tylko [Skowarnki](https://adamzorib.github.io/skowarnki/) koło Debrzna. [3](https://pl.wikipedia.org/wiki/Skowarnki)
+Uwaga dla szukających: Schönwerder to nie Sieroczyn, tylko [Skowarnki](https://adamzorib.github.io/skowarnki/) koło [Debrzna](https://adamzorib.github.io/debrzno/). [3](https://pl.wikipedia.org/wiki/Skowarnki)
 
 ### Pół kilometra drogi
 
