@@ -96,7 +96,7 @@ Dzieci chodziły na początku do szkoły w mieście. [21](https://archive.org/d
 
 W listopadzie 1875 roku posadę na stałe dostał tu nauczyciel Semrau, katolik. [24](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=62) Paul Semrau, najpewniej jego syn, urodził się w Buschwinkel w 1880 roku. Dwadzieścia lat później zdał maturę w Chojnicach. [25](https://archive.org/details/kpbc.umk.pl.586_konitz_konigliches_1900_001_211661)
 
-W 1887 roku uczył tu Leo Esch, urodzony w 1863 roku. Miał w jednej klasie dziewięćdziesięcioro dzieci. Szkołą opiekowało się miasto. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później nauczycielem był Rochmel. W lipcu 1890 roku mówił kolegom w Człuchowie, jak na lekcjach historii pokazywać, że władcy dbali o robotników, i budzić przez to patriotyzm. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_156_232199/page/n4) We wrześniu 1895 roku gazeta podała, że Steffen z Buschwinkel, najpewniej kolejny tutejszy nauczyciel, został skarbnikiem wolnego związku nauczycieli w Człuchowie. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_219_257511) Nauczyciele nie zostawali długo. Gazety i urzędowe pisma ogłaszały wolną posadę w 1886, 1892 i 1910 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=225) [41](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=220) [53](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_026_165051)
+W 1887 roku uczył tu Leo Esch, urodzony w 1863 roku. Miał w jednej klasie dziewięćdziesięcioro dzieci. Szkołą opiekowało się miasto. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później nauczycielem był Rochmel. W lipcu 1890 roku mówił kolegom w Człuchowie, jak na lekcjach historii pokazywać, że władcy dbali o robotników, i budzić przez to patriotyzm. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_156_232199/page/n4) We wrześniu 1895 roku gazeta podała, że Steffen z Buschwinkel, najpewniej kolejny tutejszy nauczyciel, został skarbnikiem wolnego związku nauczycieli w Człuchowie. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_219_257511) W wykazie szkół z listopada 1900 roku Buschwinkel i Człuchów stoją w jednym wierszu. Miały razem dziewięć posad nauczycieli. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) Nauczyciele nie zostawali długo. Gazety i urzędowe pisma ogłaszały wolną posadę w 1886, 1892 i 1910 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=225) [41](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=220) [53](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_026_165051)
 
 ### Kartka na drzewie
 
@@ -787,6 +787,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [Dziennik Bałtycki, dodatek człuchowski, 12 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) · PL  
    „Wędkarze pomogli rybom oddychać”: odśnieżony lód i przeręble na jeziorze Buszewo. — Tekst rozpoznany maszynowo · XII 2026
+
+86. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 5: „Schlochau mit Buschwinkel”, oba wyznania („par.”), razem dziewięć posad nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
