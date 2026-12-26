@@ -252,6 +252,8 @@ Niedaleko wsi właściciele stacji paliw Canpol założyli mały ogród zoologic
 
 W Canpolu był też salon samochodowy. W lipcu 2001 roku gazeta napisała, że nowe auto kupiła tam piosenkarka Justyna Steczkowska z mężem. Potrzebowali większego, bo mieli już synka, a jeździli też z babcią i dziadkiem. Sama nie miała prawa jazdy. W okolicach Człuchowa była pierwszy raz. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
 
+Jesienią 2005 roku starosta zwołał naradę o ptasiej grypie, groźnej chorobie ptaków. Ptaki miały być zamknięte, a sprawdzać to mieli policjanci. Kaczki i inne ptaki spod stacji zabrano do zamkniętych pomieszczeń. Gazeta pisała, że spędzą tam najbliższe miesiące. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
+
 ### Buszewo jest nadal
 
 Wieś przestała się nazywać Buszewo w 1950 roku. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Tę samą nazwę nosi jednak jezioro tuż obok. Ma nieco ponad osiem hektarów i jest płytkie. W najgłębszym miejscu ma około 1,8 metra. W 2006 roku gazeta pisała, że żyją w nim karpie do dziesięciu kilogramów. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81624)
@@ -285,6 +287,14 @@ Czyi to byli żołnierze? Granat, naboje, kompas i sześć monet, kopiejek, wsk
 ### Konie i pies
 
 W maju 2009 roku Tomasz Szufrajda z Sieroczyna zorganizował rajd konny. Pojechały 23 osoby na osiemnastu koniach, lasami do Lipczynka, około czterdziestu kilometrów. Trzeciego dnia wrócili. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) W tym samym roku Kama, suczka owczarka podhalańskiego z Sieroczyna, zdobyła złoty medal na wystawie w Kościelisku pod Tatrami. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82454) W październiku właścicielka zabrała ją na wystawę światową do Bratysławy. Przyjechało tam ponad 20 tysięcy psów, w tym 24 owczarki podhalańskie. Kama dostała nominację na czempiona Słowacji. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+
+### 680 tysięcy funtów
+
+Jesienią 2009 roku gazeta ostrzegała przed oszustami. Mieszkaniec Sieroczyna dostał mejla, że wygrał na loterii 680 tysięcy funtów. Pod listem podpisany był angielski bank Lloyds TSB. W takich listach proszono o numer konta i kopię paszportu. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
+
+Mężczyzna postanowił to sprawdzić i ostrzec innych. Napisał do banku i zapytał o wygraną. Bank odpowiedział, że nie ma z tym nic wspólnego, a list był „prawdopodobnie próbą wyłudzenia danych osobowych”. „Przyznam, że spodziewałem się takiej odpowiedzi”, powiedział mężczyzna. Dodał, że wielu daje się nabrać. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
+
+Rzecznik konsumentów z Człuchowa przypomniał, że „aby coś wygrać na loterii musimy wziąć w niej udział!”. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
 
 ### Kilkaset dziur w lodzie
 
@@ -396,6 +406,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 2002** — Znak z nazwą miasta przesuwa się w stronę wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
 
+**X 2005** — Ptaki spod stacji zamknięte z powodu ptasiej grypy. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
+
 **2006** — Bobry na jeziorze Buszewo. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
 **VII 2007** — Gazeta o festynie w Sieroczynie. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
@@ -407,6 +419,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 2009** — Cztery szkielety żołnierzy przy wykopie. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347)
 
 **V 2009** — Pierwszy rajd konny do Lipczynka. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357)
+
+**X 2009** — Gazeta o fałszywej wygranej na loterii. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
 
 **II 2010** — Wędkarze wykuwają dziury w lodzie na jeziorze Buszewo. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
@@ -860,6 +874,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599) · PL  
    Nr 28 (141), „Opel dla artystki”. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962) · PL  
+   S. 1: „Przed ptasią grypą”. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) · PL  
+   S. 7: fałszywa wygrana na loterii i odpowiedź banku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
