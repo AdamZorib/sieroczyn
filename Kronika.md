@@ -226,7 +226,7 @@ Uwaga dla szukających: Schönwerder to nie Sieroczyn, tylko [Skowarnki](https:/
 
 ### Pół kilometra drogi
 
-W 1969 roku młodzież ze Związku Młodzieży Wiejskiej wymieniała nawierzchnię na 500 metrach drogi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69800) Wieś miała wtedy własną szkołę. W 1971 roku jej uczniowie byli trzeci w powiatowym turnieju tenisa stołowego, za dwiema szkołami z Człuchowa. Grało pięć szkół. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70818) Kiedy szkołę zamknięto, nie wiemy dokładnie.
+W 1969 roku młodzież ze Związku Młodzieży Wiejskiej wymieniała nawierzchnię na 500 metrach drogi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69800) W kwietniu 1973 roku gazeta podała, że młodzież znowu naprawiała tu nawierzchnię. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) W tamtych latach wieś miała własną szkołę. W 1971 roku jej uczniowie byli trzeci w powiatowym turnieju tenisa stołowego, za dwiema szkołami z Człuchowa. Grało pięć szkół. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70818) Kiedy szkołę zamknięto, nie wiemy dokładnie.
 
 ### Pierwsi w kraju
 
@@ -359,6 +359,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1971** — Szkoła trzecia w powiecie w tenisie stołowym. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70818)
 
 **V 1972** — Koło Ligi Ochrony Przyrody jest pierwsze w kraju. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71809)
+
+**IV 1973** — Gazeta: młodzież znowu naprawiała drogę. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597)
 
 **VI 1973** — Rolnik Wilczek i działka w Sieroczynie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72791)
 
@@ -790,6 +792,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 5: „Schlochau mit Buschwinkel”, oba wyznania („par.”), razem dziewięć posad nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+87. [Głos Słupski (Głos Koszaliński), nr 117, 27 IV 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) · PL  
+   Młodzież z kół ZSMW naprawiała nawierzchnię dróg w Krzemieniewie i Sieroczynie — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
