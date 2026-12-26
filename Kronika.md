@@ -168,6 +168,14 @@ Relacja o powrocie z leśnej zabawy do Chojnic, 13 czerwca 1900 roku. [74](ht
 
 Żołnierze uderzyli kobietę kolbami, aż upadła. Frost się oburzył i też dostał. Zakrwawiony musiał iść do lekarza. Drugi korespondent tej samej gazety napisał, najpewniej o niej, że zachorowała ze strachu. Zapewniał jednak, że poważnych obrażeń nie było. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_135_260242/page/n1)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 29 wpisów z miejscem Buschwinkel w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Buchwinkel. To 26 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 10 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Hermann Bergte. Z 1915 roku: Julius Karl Berndt, Karl Friedrich, Julius Wilke, Johann Sieg. Z 1916 roku: Josef Wollschläger. Z 1917 roku: Karl Gruhlke. Z 1918 roku: Gustav Borck, Paul Schewe, Hermann Kutz. [80](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Hermann Kutz był ranny na liście z 2 listopada 1918 roku. Na liście z 7 listopada podano, że nie żyje. Dziewięć dalszych wpisów ma samo „Buschwinkel”, bez powiatu. Nie liczono ich wyżej. Słowo „tot” stoi tam przy czterech osobach: Karl Bergte, Karl Jahnke, Karl Schütt i Paul Rook. Paul Borck z 61. pułku piechoty był we wrześniu 1914 roku zaginiony. Dwa lata później podano, że wrócił. [80](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Mała szkoła i koniec wojny
 
 ### Trzydzieścioro sześcioro dzieci
@@ -309,6 +317,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 II 1900** — Na łące zamarza listonosz Rost. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635280/page/n2/mode/1up)
 
 **10 VI 1900** — Zabawa kupców i powrót do Chojnic, gdzie stoi wojsko. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_135_260242/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 10 nazwiskach słowo „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — W szkole jest 36 dzieci. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
@@ -727,6 +737,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
    Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
+
+80. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 29 wpisów z miejscem Buschwinkel, Kreis Schlochau, 26 różnych nazwisk z imieniem, 10 ze słowem „tot”. Także z przekręconą nazwą, na przykład Buchwinkel. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
