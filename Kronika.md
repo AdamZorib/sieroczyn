@@ -236,6 +236,14 @@ Uwaga dla szukających: Schönwerder to nie Sieroczyn, tylko [Skowarnki](https:/
 
 W 1969 roku młodzież ze Związku Młodzieży Wiejskiej wymieniała nawierzchnię na 500 metrach drogi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69800) W kwietniu 1973 roku gazeta podała, że młodzież znowu naprawiała tu nawierzchnię. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) W tamtych latach wieś miała własną szkołę. W 1971 roku jej uczniowie byli trzeci w powiatowym turnieju tenisa stołowego, za dwiema szkołami z Człuchowa. Grało pięć szkół. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70818) Kiedy szkołę zamknięto, nie wiemy dokładnie.
 
+### 1593 karteczki
+
+Od jesieni 1968 do wiosny 1969 roku uczniowie wiejskich szkół zatrzymywali na drogach samochody. Kto podwiózł dziecko, dostawał od niego karteczkę. Akcja nazywała się „Kierowco pomóż dziecku, dziecko odpłaci ci uśmiechem”. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69773)
+
+Zgłosiło się około stu kierowców z całego województwa. Przysłali ponad 24 tysiące karteczek. Najwięcej, 1593, miał kierowca z Sieroczyna, który pracował w powiatowym zarządzie dróg. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69773) Dwa dni wcześniej ta sama gazeta napisała, że zwycięzca jest z Człuchowa. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69770) Sieroczyn dopiero od stycznia 1969 roku nie należał do miasta. [96](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
+
+Najlepszym dawano radia i zegarki, a wszystkim nagrodzonym plakietkę na szybę, żeby dzieci wiedziały, kogo zatrzymać. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69773)
+
 ### Pierwsi w kraju
 
 W maju 1972 roku rozstrzygnięto ogólnopolski konkurs dla dzieci „Dzień Leśnego Lata”. Pierwsze miejsce wśród zespołów zajęło koło Ligi Ochrony Przyrody z Sieroczyna. Drugie było koło ze szkoły w [Krępsku](https://adamzorib.github.io/krepsk/), najpewniej tym koło Człuchowa. Za to, że byli najlepsi w województwie, dzieci z Sieroczyna dostały od gazety namioty. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71809)
@@ -391,6 +399,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 I 1969** — Sieroczyn przestaje należeć do Człuchowa. [96](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
 **IV 1969** — Młodzież naprawia pół kilometra drogi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69800)
+
+**VI 1969** — Kierowca z Sieroczyna ma najwięcej karteczek od dzieci w województwie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69773)
 
 **III 1971** — Szkoła trzecia w powiecie w tenisie stołowym. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70818)
 
@@ -880,6 +890,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458) · PL  
    S. 7: fałszywa wygrana na loterii i odpowiedź banku. — Tekst rozpoznany maszynowo · XII 2026
+
+101. [„Głos Koszaliński”, nr 149 (5192), 12 VI 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69773) · PL  
+   S. 6: „Kierowca - przyjaciel dzieci”. Nazwę wsi maszyna odczytała jako „Siergczyn pod Człuchowem”. — Tekst rozpoznany maszynowo · XII 2026
+
+102. [„Głos Koszaliński”, nr 147 (5190), 10 VI 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69770) · PL  
+   S. 3: „Przyjaciele dzieci”, finał akcji w Koszalinie. Zwycięzca jest tu „z Człuchowa”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
