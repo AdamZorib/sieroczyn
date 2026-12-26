@@ -216,7 +216,7 @@ Według gazety z 1970 roku Sieroczyn zajęła 24 lutego 1945 roku radziecka 1
 
 ### Trzy nazwy
 
-Po Buschwinkel wieś miała jeszcze dwie nazwy. W urzędowym wykazie z kwietnia 1947 roku jest już Sieroczyn. [4](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Używano jednak także innej, Buszewo. W 1950 roku urząd ogłosił, że Buszewo to odtąd Sieroczyn. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) W 1948 roku wieś nadal liczono do miasta. [5](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+Po Buschwinkel wieś miała jeszcze dwie nazwy. W urzędowym wykazie z kwietnia 1947 roku jest już Sieroczyn. [4](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Używano jednak także innej, Buszewo. W 1950 roku urząd ogłosił, że Buszewo to odtąd Sieroczyn. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) W 1948 roku wieś nadal liczono do miasta. [5](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) Od 1 stycznia 1969 roku już do niego nie należy. Rząd oddał ją wtedy gromadzie [Chrząstowo](https://adamzorib.github.io/chrzastowo/), czyli ówczesnej małej gminie. Tak samo zrobił z [Kołdowem](https://adamzorib.github.io/koldowo/) i ośmioma innymi miejscowościami. [96](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
 ![Buszewo zmienia się w Sieroczyn](assets/nazwa1950.webp)
 
@@ -365,6 +365,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 IV 1947** — Nazwa Sieroczyn w urzędowym wykazie. [4](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
 **VI 1950** — Buszewo zostaje Sieroczynem. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
+
+**1 I 1969** — Sieroczyn przestaje należeć do Człuchowa. [96](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
 **IV 1969** — Młodzież naprawia pół kilometra drogi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69800)
 
@@ -837,6 +839,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) · PL  
    S. 7: suczka Kama na światowej wystawie psów w Bratysławie, 8–11 X 2009. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Dziennik Ustaw 1968, nr 45, poz. 331](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) · PL  
+   S. 511–513: rozporządzenie z 10 grudnia 1968 roku o zmianie granic miast, punkt 2 o Człuchowie. Obowiązywało od 1 stycznia 1969 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
