@@ -36,7 +36,7 @@ W 1931 roku powiatowy kalendarz pokazał na zdjęciu „motykę z poroża” 
 
 Zdjęcie z kalendarza powiatowego. Motyka z Buschwinkel leży pośrodku. Kamienne narzędzia po bokach są ze Skórzewa i Polnicy. [56](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/78/)
 
-Isbaner miał szczęście do miejsca. W Sieroczynie zapisano ponad trzydzieści stanowisk archeologicznych. Najstarsze są z epoki kamienia. [73](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+W Sieroczynie zapisano ponad trzydzieści stanowisk archeologicznych. Najstarsze są z epoki kamienia. [73](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### Wał w lesie
 
@@ -74,7 +74,7 @@ Potem jest skok. Podręcznik z 1868 roku podaje 39 domów i 321 mieszkańców
 
 Dwie strony tej samej tabeli. Wiersz 39: 93 budynki, w tym 39 domów, i 321 mieszkańców. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up)
 
-### Sto talarów
+### Pożar domu Knutha
 
 W 1842 roku spalił się dom Jacoba Knutha. Kasa ubezpieczeń od ognia przyznała mu 100 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Na tej samej liście są sumy po 40 talarów za stodołę i po 700 za dom z oborą. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=224)
 
@@ -96,7 +96,11 @@ Dzieci chodziły na początku do szkoły w mieście. [21](https://archive.org/d
 
 W listopadzie 1875 roku posadę na stałe dostał tu nauczyciel Semrau, katolik. [24](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=62) Paul Semrau, najpewniej jego syn, urodził się w Buschwinkel w 1880 roku. Dwadzieścia lat później zdał maturę w Chojnicach. [25](https://archive.org/details/kpbc.umk.pl.586_konitz_konigliches_1900_001_211661)
 
-W 1887 roku uczył tu Leo Esch, urodzony w 1863 roku. Miał w jednej klasie dziewięćdziesięcioro dzieci. Szkołą opiekowało się miasto. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Trzy lata później nauczycielem był Rochmel. W lipcu 1890 roku mówił kolegom w Człuchowie, jak na lekcjach historii pokazywać, że władcy dbali o robotników, i budzić przez to patriotyzm. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_156_232199/page/n4) We wrześniu 1895 roku gazeta podała, że Steffen z Buschwinkel, najpewniej kolejny tutejszy nauczyciel, został skarbnikiem wolnego związku nauczycieli w Człuchowie. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_219_257511) W wykazie szkół z listopada 1900 roku Buschwinkel i Człuchów stoją w jednym wierszu. Miały razem dziewięć posad nauczycieli. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) Nauczyciele nie zostawali długo. Gazety i urzędowe pisma ogłaszały wolną posadę w 1886, 1892 i 1910 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=225) [41](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=220) [53](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_026_165051)
+W 1887 roku uczył tu Leo Esch, urodzony w 1863 roku. Miał w jednej klasie dziewięćdziesięcioro dzieci. Szkołą opiekowało się miasto. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+Trzy lata później nauczycielem był Rochmel. W lipcu 1890 roku mówił kolegom w Człuchowie, jak na lekcjach historii pokazywać, że władcy dbali o robotników, i budzić przez to patriotyzm. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_156_232199/page/n4) We wrześniu 1895 roku gazeta podała, że Steffen z Buschwinkel, najpewniej kolejny tutejszy nauczyciel, został skarbnikiem wolnego związku nauczycieli w Człuchowie. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_219_257511)
+
+W wykazie szkół z listopada 1900 roku Buschwinkel i Człuchów stoją w jednym wierszu. Miały razem dziewięć posad nauczycieli. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) Nauczyciele nie zostawali długo. Gazety i urzędowe pisma ogłaszały wolną posadę w 1886, 1892 i 1910 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=225) [41](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=220) [53](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_026_165051)
 
 ### Kartka na drzewie
 
@@ -106,7 +110,7 @@ W 1887 roku uczył tu Leo Esch, urodzony w 1863 roku. Miał w jednej klasie
 
 Wiadomość z Człuchowa z 12 maja w gdańskiej gazecie. [26](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665597/page/n1/mode/1up)
 
-### Osiemdziesiąt sześć lat
+### Henriette Gast w zawierusze
 
 W grudniu 1885 roku mąż Henriette Gast poszedł do miasta. Ona miała 86 lat i od pewnego czasu słabł jej umysł. Wyszła z domu i w zawierusze zabłądziła. Następnego dnia przed południem znaleziono ją w miejskim lesie. „Padła ofiarą mrozu”. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_294_138046/page/n1/mode/1up)
 
@@ -126,11 +130,11 @@ Urzędowe pismo o zdrowiu z Berlina, wydane na początku 1889 roku. Wiadomoś
 
 5 lutego 1889 roku siedemnastoletni parobek z [Uniechowa](https://adamzorib.github.io/uniechow/) obciął ogon koniowi Augusta Fedtkego. Włosie sprzedał handlarzowi za parę fenigów. W sądzie przyznał, że chciał sobie pozwolić na luksus palenia cygar. Był już karany za kradzieże. Dostał sześć miesięcy więzienia. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85068)
 
-### Dwie krowy
+### Kary za krowy, drewno i dom
 
-Z gazety z 1889 roku widać, jak miasto pilnowało swojej ziemi. Jedenastoletni syn Hermanna Stoecka pasł w czerwcu dwie krowy na pastwisku, które należało do miejskiego lasu. Ojciec miał zapłacić dwie marki albo iść na dobę do aresztu. Odwołał się i w październiku przegrał. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85214) Joseph Wiese zapłacił trzy marki, bo wywiózł drewno i nie oddał kwitu. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85055) Andreas Schaewe zapłacił pięć. Nie rozebrał domu, który groził zawaleniem, choć kazała mu policja. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85134)
+W 1889 roku gazeta pisała o karach dla ludzi z Buschwinkel. Jedenastoletni syn Hermanna Stoecka pasł w czerwcu dwie krowy na pastwisku, które należało do miejskiego lasu. Ojciec miał zapłacić dwie marki albo iść na dobę do aresztu. Odwołał się i w październiku przegrał. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85214) Joseph Wiese zapłacił trzy marki, bo wywiózł drewno i nie oddał kwitu. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85055) Andreas Schaewe zapłacił pięć. Nie rozebrał domu, który groził zawaleniem, choć kazała mu policja. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85134)
 
-### Ostatni adres: Berlin
+### Rzeźnik Bork
 
 Theodor Friedrich August Bork urodził się w Buschwinkel 1 marca 1860 roku. Został mistrzem rzeźnickim. Ostatni znany adres miał w Berlinie. W kwietniu 1890 roku tamtejszy sąd szukał go przez gazetę razem z ponad setką innych mężczyzn. Byli to rezerwiści. Zarzucano im, że wyjechali z kraju bez pozwolenia. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW222ECF5IB3GYR57MWIEKJ3XRO3FCH3?issuepage=9) Dokąd pojechał, nie wiemy.
 
@@ -154,7 +158,7 @@ Wiadomość z Człuchowa w gazecie z Elbląga, październik 1890 roku. [39](
 
 Wiadomość z gazety z 18 września 1891 roku. W środku artyleria staje „niedaleko szkoły w Buschwinkel”. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1/mode/1up)
 
-### Las pali się naprawdę
+### Pożar miejskiego lasu
 
 14 września po południu, w przedostatnim dniu manewrów, w Człuchowie ogłoszono alarm. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_216_245789/page/n1) [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1/mode/1up) Palił się miejski las, pół mili od miasta, czyli niecałe cztery kilometry. Zanim przyjechała ochotnicza straż, ogień zgasili robotnicy kolejowi i żołnierze, którzy byli w pobliżu. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_216_245789/page/n1)
 
@@ -164,7 +168,7 @@ Po polsku: alarm pożarowy. Pierwsza wiadomość, w której jest mowa o sześc
 
 Pierwsza wiadomość mówiła o sześciu morgach. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_216_245789/page/n1) Następnego dnia okazało się, że spłonęło ponad czterdzieści, czyli około dziesięciu hektarów. Drzewa miały od dziewięciu do dwunastu lat. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1/mode/1up) Miejski las dochodził do pól Buschwinkel, [7](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) ale gazeta nie podała, w której części się paliło. O manewrach i pożarze pisze też [kronika Człuchowa](https://adamzorib.github.io/czluchow/#manewry1891).
 
-### Radny i cielę
+### Radny Isbaner i leśnik Schröder
 
 August Isbaner z Buschwinkel zasiadał w radzie miasta. W 1899 roku wybrano go ponownie. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521) Pierwszy raz wszedł do rady najpewniej w 1887 roku. [31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84442) W 1895 roku zgłosił się do konkursu małych gospodarstw w powiecie. Nagrody nie dostał, miał tylko dostać od dwudziestu do trzydziestu marek na porządną gnojownię. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) Dwa lata później dostał 50 marek nagrody za byki. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507) To najpewniej ten sam Isbaner, który oddał muzeum naczynia z grobów.
 
@@ -214,7 +218,7 @@ Mapa z 1935 roku pokazuje, że wieś nie miała środka. Zagrody stały daleko
 
 O latach 1933–1945 nie znaleźliśmy prawie nic. Rozdział o Buschwinkel napisał M. Vollack w książce o powiecie, wydanej w Kilonii w 1974 roku. [57](https://www.digitale-sammlungen.de/de/view/bsb00096715?page=361) Nie mieliśmy jej w rękach.
 
-### 24 lutego 1945
+### Zaginieni i wejście wojsk radzieckich
 
 Na powojennej liście zaginionych niemieckiego Czerwonego Krzyża są dwie osoby z dopiskiem „Buschwinkel, styczeń 1945”. Jedna to Franz Wolff ze wsi. Miał siedemnaście lat, osiemnaste urodziny wypadały mu 20 lutego. Druga to Ernst Gruber, dojarz z Prus Wschodnich, wtedy żołnierz. Przy nim nie dopisano, o które Buschwinkel chodzi, ale najpewniej o to samo. [79](https://archive.org/details/xa-vermiss_20260918_1511) Co się z nimi stało, lista nie mówi.
 
@@ -222,9 +226,11 @@ Według gazety z 1970 roku Sieroczyn zajęła 24 lutego 1945 roku radziecka 1
 
 ## 1945–1989 · Nowi ludzie, nowa nazwa
 
-### Trzy nazwy
+### Trzy nazwy i osobna wieś
 
-Po Buschwinkel wieś miała jeszcze dwie nazwy. W urzędowym wykazie z kwietnia 1947 roku jest już Sieroczyn. [4](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Używano jednak także innej, Buszewo. W 1950 roku urząd ogłosił, że Buszewo to odtąd Sieroczyn. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) W 1948 roku wieś nadal liczono do miasta. [5](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) Od 1 stycznia 1969 roku już do niego nie należy. Rząd oddał ją wtedy gromadzie [Chrząstowo](https://adamzorib.github.io/chrzastowo/), czyli ówczesnej małej gminie. Tak samo zrobił z [Kołdowem](https://adamzorib.github.io/koldowo/) i ośmioma innymi miejscowościami. [96](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
+Po Buschwinkel wieś miała jeszcze dwie nazwy. W urzędowym wykazie z kwietnia 1947 roku jest już Sieroczyn. [4](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Używano jednak także innej, Buszewo. W 1950 roku urząd ogłosił, że Buszewo to odtąd Sieroczyn. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
+
+W 1948 roku wieś nadal liczono do miasta. [5](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) Od 1 stycznia 1969 roku już do niego nie należy. Rząd oddał ją wtedy gromadzie [Chrząstowo](https://adamzorib.github.io/chrzastowo/), czyli ówczesnej małej gminie. Tak samo zrobił z [Kołdowem](https://adamzorib.github.io/koldowo/) i ośmioma innymi miejscowościami. [96](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
 ![Buszewo zmienia się w Sieroczyn](assets/nazwa1950.webp)
 
@@ -232,11 +238,7 @@ Dziennik urzędowy ze Szczecina. W drugim wierszu kolejno: Buszewo, Sieroczyn, 
 
 Uwaga dla szukających: Schönwerder to nie Sieroczyn, tylko [Skowarnki](https://adamzorib.github.io/skowarnki/) koło [Debrzna](https://adamzorib.github.io/debrzno/). [3](https://pl.wikipedia.org/wiki/Skowarnki)
 
-### Pół kilometra drogi
-
-W 1969 roku młodzież ze Związku Młodzieży Wiejskiej wymieniała nawierzchnię na 500 metrach drogi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69800) W kwietniu 1973 roku gazeta podała, że młodzież znowu naprawiała tu nawierzchnię. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) W tamtych latach wieś miała własną szkołę. W 1971 roku jej uczniowie byli trzeci w powiatowym turnieju tenisa stołowego, za dwiema szkołami z Człuchowa. Grało pięć szkół. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70818) Kiedy szkołę zamknięto, nie wiemy dokładnie.
-
-### 1593 karteczki
+### Karteczki od dzieci
 
 Od jesieni 1968 do wiosny 1969 roku uczniowie wiejskich szkół zatrzymywali na drogach samochody. Kto podwiózł dziecko, dostawał od niego karteczkę. Akcja nazywała się „Kierowco pomóż dziecku, dziecko odpłaci ci uśmiechem”. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69773)
 
@@ -244,11 +246,15 @@ Zgłosiło się około stu kierowców z całego województwa. Przysłali ponad 
 
 Najlepszym dawano radia i zegarki, a wszystkim nagrodzonym plakietkę na szybę, żeby dzieci wiedziały, kogo zatrzymać. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69773)
 
-### Pierwsi w kraju
+### Naprawa drogi i szkoła
+
+W 1969 roku młodzież ze Związku Młodzieży Wiejskiej wymieniała nawierzchnię na 500 metrach drogi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69800) W kwietniu 1973 roku gazeta podała, że młodzież znowu naprawiała tu nawierzchnię. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) W tamtych latach wieś miała własną szkołę. W 1971 roku jej uczniowie byli trzeci w powiatowym turnieju tenisa stołowego, za dwiema szkołami z Człuchowa. Grało pięć szkół. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70818) Kiedy szkołę zamknięto, nie wiemy dokładnie.
+
+### Dzieci wygrywają konkurs przyrodniczy
 
 W maju 1972 roku rozstrzygnięto ogólnopolski konkurs dla dzieci „Dzień Leśnego Lata”. Pierwsze miejsce wśród zespołów zajęło koło Ligi Ochrony Przyrody z Sieroczyna. Drugie było koło ze szkoły w [Krępsku](https://adamzorib.github.io/krepsk/), najpewniej tym koło Człuchowa. Za to, że byli najlepsi w województwie, dzieci z Sieroczyna dostały od gazety namioty. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71809)
 
-### Chałupa i kobyła
+### Rolnik Wilczek i działka we wsi
 
 W 1973 roku gazeta opisała kłopot rolnika Wilczka z Człuchowa. Na jego polach miały kiedyś stanąć bloki, a na miejscu zagrody nowe centrum miasta. Dom, stodołę, oborę i chlewnię miał rozebrać już za rok. Podpowiedziano, że może kupić działkę w Sieroczynie. Miał 62 lata. „Jakby do obecnej chałupy można było zaprzęgnąć kobyłę”, napisał Józef Kiełb w „Głosie Koszalińskim”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72791) Czy Wilczek się tu przeniósł, nie wiemy.
 
@@ -262,21 +268,21 @@ W Canpolu był też salon samochodowy. W lipcu 2001 roku gazeta napisała, ż
 
 Jesienią 2005 roku starosta zwołał naradę o ptasiej grypie, groźnej chorobie ptaków. Ptaki miały być zamknięte, a sprawdzać to mieli policjanci. Kaczki i inne ptaki spod stacji zabrano do zamkniętych pomieszczeń. Gazeta pisała, że spędzą tam najbliższe miesiące. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
 
-### Buszewo jest nadal
+### Rezerwat „Sosny”
+
+W lesie koło wsi jest rezerwat „Sosny”. W 2001 roku gazeta podała, że drzewa mają 185 lat, a kilka z nich 36 metrów wysokości. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67606)
+
+### Przesunięta tablica Człuchowa
+
+W maju 2002 roku tablica z nazwą miasta na drodze do Sieroczyna przesunęła się o kilkadziesiąt metrów w stronę wsi. Ludzie zastanawiali się, czy Człuchów się powiększył. Zastępca burmistrza wyjaśnił, że stara tablica była zniszczona, a robotnicy „przedobrzyli” z ustawianiem nowej. Kilka dni później znak wrócił na dawne miejsce. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Miasto urosło tu dziesięć lat wcześniej: w 1992 roku dostało 74 hektary z pól Sieroczyna. [1](https://pl.wikipedia.org/wiki/Sieroczyn)
+
+### Jezioro Buszewo
 
 Wieś przestała się nazywać Buszewo w 1950 roku. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Tę samą nazwę nosi jednak jezioro tuż obok. Ma nieco ponad osiem hektarów i jest płytkie. W najgłębszym miejscu ma około 1,8 metra. W 2006 roku gazeta pisała, że żyją w nim karpie do dziesięciu kilogramów. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81624)
 
 Od strony Sieroczyna nie wolno było wtedy łowić. Brzeg jest tam zamulony, a ryby miały mieć spokój. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81624) Na jeziorze żyły też bobry. Jedna rodzina mieszkała tu od około trzech lat. Najpewniej przywędrowała z jeziora Krępsko. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
-### Sosny
-
-W lesie koło wsi jest rezerwat „Sosny”. W 2001 roku gazeta podała, że drzewa mają 185 lat, a kilka z nich 36 metrów wysokości. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67606) Kiełkowały więc w czasach, gdy w Buschwinkel stał jeden dom.
-
-### Znak, który chodził
-
-W maju 2002 roku tablica z nazwą miasta na drodze do Sieroczyna przesunęła się o kilkadziesiąt metrów w stronę wsi. Ludzie zastanawiali się, czy Człuchów się powiększył. Zastępca burmistrza wyjaśnił, że stara tablica była zniszczona, a robotnicy „przedobrzyli” z ustawianiem nowej. Kilka dni później znak wrócił na dawne miejsce. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Naprawdę miasto urosło tu dziesięć lat wcześniej. W 1992 roku dostało 74 hektary z pól Sieroczyna. [1](https://pl.wikipedia.org/wiki/Sieroczyn)
-
-### Stare piosenki i nowe komputery
+### Festyn i świetlica
 
 Na początku lipca 2007 roku gazeta opisała festyn w Sieroczynie. Przygotowali go sołtys, rada sołecka i koło gospodyń. Bawili się prawie wszyscy mieszkańcy. Seniorki przypomniały piosenki, które śpiewał kiedyś ludowy zespół koła. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
 
@@ -296,7 +302,7 @@ Czyi to byli żołnierze? Granat, naboje, kompas i sześć monet, kopiejek, wsk
 
 W maju 2009 roku Tomasz Szufrajda z Sieroczyna zorganizował rajd konny. Pojechały 23 osoby na osiemnastu koniach, lasami do Lipczynka, około czterdziestu kilometrów. Trzeciego dnia wrócili. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) W tym samym roku Kama, suczka owczarka podhalańskiego z Sieroczyna, zdobyła złoty medal na wystawie w Kościelisku pod Tatrami. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82454) W październiku właścicielka zabrała ją na wystawę światową do Bratysławy. Przyjechało tam ponad 20 tysięcy psów, w tym 24 owczarki podhalańskie. Kama dostała nominację na czempiona Słowacji. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
-### 680 tysięcy funtów
+### Fałszywa wygrana na loterii
 
 Jesienią 2009 roku gazeta ostrzegała przed oszustami. Mieszkaniec Sieroczyna dostał mejla, że wygrał na loterii 680 tysięcy funtów. Pod listem podpisany był angielski bank Lloyds TSB. W takich listach proszono o numer konta i kopię paszportu. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
 
@@ -310,17 +316,17 @@ Zima na początku 2010 roku była długa i mroźna. Jezioro Buszewo zamarzło,
 
 Przyszło więc wielu wędkarzy. Odśnieżyli duże kawałki lodu, wykuli kilkanaście wielkich dziur i kilkaset mniejszych. Przelewali też wodę, żeby nabrała powietrza. Ryby jeszcze się nie dusiły, ale prezes koła wolał „dmuchać na zimne”. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
-### Kiedy ścieżka na Canpol?
+### Ścieżka do stacji Canpol
 
-Takie pytanie postawiła gazeta w lipcu 2008 roku. O ścieżce dla pieszych i rowerów z Człuchowa do stacji Canpol mówiono już od kilku lat. Miasto miało gotowy projekt, ale nie chciało płacić samo. Wójt gminy Człuchów też był za budową, tylko chciał ścieżki dłuższej, przynajmniej do Jaromierza. Ta do Canpolu, mówił, służyłaby głównie mieszkańcom miasta. Współwłaścicielka stacji żałowała, że nie zbudowano jej rok wcześniej, przy remoncie szosy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82537)
+„Kiedy ścieżka na Canpol?”, pytała gazeta w lipcu 2008 roku. O ścieżce dla pieszych i rowerów z Człuchowa do stacji Canpol mówiono już od kilku lat. Miasto miało gotowy projekt, ale nie chciało płacić samo. Wójt gminy Człuchów też był za budową, tylko chciał ścieżki dłuższej, przynajmniej do Jaromierza. Ta do Canpolu, mówił, służyłaby głównie mieszkańcom miasta. Współwłaścicielka stacji żałowała, że nie zbudowano jej rok wcześniej, przy remoncie szosy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82537)
 
 W końcu miasto i gmina zapłaciły za projekt po połowie. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) Budowę wzięła na siebie dyrekcja dróg krajowych. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) Dwa lata wcześniej jej rzecznik mówił, że o pieniądzach nie ma mowy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82537) We wrześniu 2010 roku burmistrz zapewniał, że ścieżka będzie gotowa jeszcze w tym roku. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) W październiku prace już trwały. Ścieżka miała mieć 1874 metry i kosztować ponad 750 tysięcy złotych. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) Czy ją wtedy skończono, nie ustaliliśmy.
 
-### „A gdzie to jest?”
+### Sołtyska i nowe domy
 
 Beata Babut została sołtyską w 2007 roku. Na początku słyszała pytanie: „Sieroczyn? A gdzie to jest?” Do lata 2010 roku powstało jedenaście nowych budynków. Koło gospodyń miało 26 członkiń, a na Zielone Świątki bawiło się tu 400 osób. W całym sołectwie mieszkało wtedy około dwustu. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637)
 
-Pod koniec 2025 roku było ich już 318. [1](https://pl.wikipedia.org/wiki/Sieroczyn) To prawie tyle, co w kolonii z 1868 roku.
+Pod koniec 2025 roku było ich już 318. [1](https://pl.wikipedia.org/wiki/Sieroczyn)
 
 ## Kalendarium
 
@@ -362,8 +368,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1890** — Sąd w Berlinie szuka rzeźnika Borka, urodzonego w Buschwinkel. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW222ECF5IB3GYR57MWIEKJ3XRO3FCH3?issuepage=9)
 
-**VII 1890** — Nauczyciel Rochmel mówi kolegom o lekcjach historii. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_156_232199/page/n4)
-
 **14 X 1890** — Wóz gospodarza K. zabija cennego konia. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.8702961/page/n0/mode/1up)
 
 **8–9 VI 1891** — Conwentz otwiera groby na polu Isbanera. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.135.11570248/page/n1)
@@ -374,11 +378,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1893** — Młot z poroża spod fundamentu domu. [14](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=316)
 
-**IX 1895** — Steffen z Buschwinkel zostaje skarbnikiem związku nauczycieli. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_219_257511)
-
 **IX 1899** — Ogłoszenie o zamknięciu punktu pocztowego. [46](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=376)
-
-**30 IX 1899** — Przodownik Kowalski wybrany w kasie chorych robotników. [51](https://www.digitale-sammlungen.de/de/view/bsb12048173?page=123)
 
 **23 XI 1899** — Isbaner znów w radzie miasta. [47](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521)
 
@@ -402,21 +402,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1969** — Kierowca z Sieroczyna ma najwięcej karteczek od dzieci w województwie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69773)
 
-**III 1971** — Szkoła trzecia w powiecie w tenisie stołowym. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70818)
-
 **V 1972** — Koło Ligi Ochrony Przyrody jest pierwsze w kraju. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71809)
 
-**IV 1973** — Gazeta: młodzież znowu naprawiała drogę. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597)
-
-**VI 1973** — Rolnik Wilczek i działka w Sieroczynie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72791)
+**1988** — Gród z VIII–IX wieku koło wsi trafia do rejestru zabytków. [73](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 **15 VII 1992** — Miasto dostaje 74 hektary z pól wsi. [1](https://pl.wikipedia.org/wiki/Sieroczyn)
 
 **XII 2000** — Przyjeżdżają niedźwiedzie Małgosia i Wojtek. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
 **V 2002** — Znak z nazwą miasta przesuwa się w stronę wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
-
-**X 2005** — Ptaki spod stacji zamknięte z powodu ptasiej grypy. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
 
 **2006** — Bobry na jeziorze Buszewo. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
@@ -430,13 +424,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 2009** — Pierwszy rajd konny do Lipczynka. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357)
 
-**X 2009** — Gazeta o fałszywej wygranej na loterii. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82458)
-
 **II 2010** — Wędkarze wykuwają dziury w lodzie na jeziorze Buszewo. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
 **VII 2010** — Gazeta opisuje wieś, w której przybywa domów. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637)
 
 **X 2010** — Trwa budowa ścieżki z Człuchowa do Canpolu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
+
+**koniec 2025** — W sołectwie jest 318 mieszkańców. [1](https://pl.wikipedia.org/wiki/Sieroczyn)
 
 ## Liczby, nazwy, osoby
 
