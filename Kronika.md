@@ -130,6 +130,14 @@ Urzędowe pismo o zdrowiu z Berlina, wydane na początku 1889 roku. Wiadomoś
 
 Z gazety z 1889 roku widać, jak miasto pilnowało swojej ziemi. Jedenastoletni syn Hermanna Stoecka pasł w czerwcu dwie krowy na pastwisku, które należało do miejskiego lasu. Ojciec miał zapłacić dwie marki albo iść na dobę do aresztu. Odwołał się i w październiku przegrał. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85214) Joseph Wiese zapłacił trzy marki, bo wywiózł drewno i nie oddał kwitu. [34](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85055) Andreas Schaewe zapłacił pięć. Nie rozebrał domu, który groził zawaleniem, choć kazała mu policja. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85134)
 
+### Ostatni adres: Berlin
+
+Theodor Friedrich August Bork urodził się w Buschwinkel 1 marca 1860 roku. Został mistrzem rzeźnickim. Ostatni znany adres miał w Berlinie. W kwietniu 1890 roku tamtejszy sąd szukał go przez gazetę razem z ponad setką innych mężczyzn. Byli to rezerwiści. Zarzucano im, że wyjechali z kraju bez pozwolenia. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW222ECF5IB3GYR57MWIEKJ3XRO3FCH3?issuepage=9) Dokąd pojechał, nie wiemy.
+
+![Numer 62](assets/bork1890k.webp)
+
+W środku mistrz rzeźnicki Bork, „urodzony 1 marca 1860 roku w Buschwinkel”. Z długiej listy sądu w Berlinie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW222ECF5IB3GYR57MWIEKJ3XRO3FCH3?issuepage=9)
+
 ### Dyszel
 
 14 października 1890 roku około ósmej wieczorem gospodarz K. wracał pijany z miasta i poganiał konia. Koło hotelu Wolffroma ruszał właśnie powóz z cennymi końmi. Było tam słabe światło. Wozy zderzyły się i dyszel K. przebił pierś jednego z koni. Zwierzę padło po krótkiej chwili. Mówiono, że było warte 800 marek. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.8702961/page/n0/mode/1up)
@@ -242,6 +250,8 @@ W 1973 roku gazeta opisała kłopot rolnika Wilczka z Człuchowa. Na jego pol
 
 Niedaleko wsi właściciele stacji paliw Canpol założyli mały ogród zoologiczny. W 2000 roku żył tam bocian z jednym okiem i złamanym skrzydłem. Młodą lisicę przyniósł nadleśniczy, a wiewiórkę Filipka dzieci z kolonii. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59932) Przed Bożym Narodzeniem przyjechały z Oliwy dwa niedźwiedzie himalajskie, Małgosia i Wojtek. Tamten ogród nie miał dla nich miejsca. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
+W Canpolu był też salon samochodowy. W lipcu 2001 roku gazeta napisała, że nowe auto kupiła tam piosenkarka Justyna Steczkowska z mężem. Potrzebowali większego, bo mieli już synka, a jeździli też z babcią i dziadkiem. Sama nie miała prawa jazdy. W okolicach Człuchowa była pierwszy raz. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599)
+
 ### Buszewo jest nadal
 
 Wieś przestała się nazywać Buszewo w 1950 roku. [6](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Tę samą nazwę nosi jednak jezioro tuż obok. Ma nieco ponad osiem hektarów i jest płytkie. W najgłębszym miejscu ma około 1,8 metra. W 2006 roku gazeta pisała, że żyją w nim karpie do dziesięciu kilogramów. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81624)
@@ -331,6 +341,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 II 1889** — Parobek obcina koniowi ogon. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85068)
 
 **30 X 1889** — Sąd i dwie krowy na miejskiej łące. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85214)
+
+**IV 1890** — Sąd w Berlinie szuka rzeźnika Borka, urodzonego w Buschwinkel. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW222ECF5IB3GYR57MWIEKJ3XRO3FCH3?issuepage=9)
 
 **VII 1890** — Nauczyciel Rochmel mówi kolegom o lekcjach historii. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_156_232199/page/n4)
 
@@ -842,6 +854,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Dziennik Ustaw 1968, nr 45, poz. 331](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) · PL  
    S. 511–513: rozporządzenie z 10 grudnia 1968 roku o zmianie granic miast, punkt 2 o Człuchowie. Obowiązywało od 1 stycznia 1969 roku. — Odczyt ze skanu · XII 2026
+
+97. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 IV 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KW222ECF5IB3GYR57MWIEKJ3XRO3FCH3?issuepage=9) · DE  
+   S. 9, sąd szuka ludzi, którzy ostatnio mieszkali w Berlinie. Numer 62: rzeźnik Bork, urodzony „in Buschwinkel, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
+
+98. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67599) · PL  
+   Nr 28 (141), „Opel dla artystki”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
