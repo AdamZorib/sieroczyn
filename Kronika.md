@@ -256,6 +256,12 @@ W lesie koło wsi jest rezerwat „Sosny”. W 2001 roku gazeta podała, że 
 
 W maju 2002 roku tablica z nazwą miasta na drodze do Sieroczyna przesunęła się o kilkadziesiąt metrów w stronę wsi. Ludzie zastanawiali się, czy Człuchów się powiększył. Zastępca burmistrza wyjaśnił, że stara tablica była zniszczona, a robotnicy „przedobrzyli” z ustawianiem nowej. Kilka dni później znak wrócił na dawne miejsce. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Naprawdę miasto urosło tu dziesięć lat wcześniej. W 1992 roku dostało 74 hektary z pól Sieroczyna. [1](https://pl.wikipedia.org/wiki/Sieroczyn)
 
+### Stare piosenki i nowe komputery
+
+Na początku lipca 2007 roku gazeta opisała festyn w Sieroczynie. Przygotowali go sołtys, rada sołecka i koło gospodyń. Bawili się prawie wszyscy mieszkańcy. Seniorki przypomniały piosenki, które śpiewał kiedyś ludowy zespół koła. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
+
+W grudniu gmina podała, że dzięki radzie sołeckiej wieś dostanie z fundacji 8,5 tysiąca złotych. Pięć tysięcy miała dołożyć sama. W świetlicy zaplanowano nowe okna i dwa komputery z internetem. Mieszkańcy mieli z nich korzystać trzy razy w tygodniu, od szesnastej do dwudziestej. [89](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) W lutym 2008 roku świetlica była już po remoncie. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
+
 ### Kozak w drodze do Paryża
 
 W czerwcu 2008 roku przez wieś jechał konno Walery Popow, 56 lat, Kozak z Kurganu na Syberii. Wyjechał 24 marca, a we wrześniu chciał być w Paryżu. Jechał, żeby w Rosji zaczęto poważnie traktować hipoterapię, czyli leczenie dzieci jazdą na koniu. Przenocował u Tadeusza Matwijewicza. Na śniadanie były przepiórcze jajka na miękko. Gospodarz dał mu mapę. Gazeta miała nadzieję, że w drodze powrotnej Kozak znów trafi do Sieroczyna. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82514)
@@ -268,13 +274,19 @@ Czyi to byli żołnierze? Granat, naboje, kompas i sześć monet, kopiejek, wsk
 
 ### Konie i pies
 
-W maju 2009 roku Tomasz Szufrajda z Sieroczyna zorganizował rajd konny. Pojechały 23 osoby na osiemnastu koniach, lasami do Lipczynka, około czterdziestu kilometrów. Trzeciego dnia wrócili. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) W tym samym roku Kama, suczka owczarka podhalańskiego z Sieroczyna, zdobyła złoty medal na wystawie w Kościelisku pod Tatrami. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82454)
+W maju 2009 roku Tomasz Szufrajda z Sieroczyna zorganizował rajd konny. Pojechały 23 osoby na osiemnastu koniach, lasami do Lipczynka, około czterdziestu kilometrów. Trzeciego dnia wrócili. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) W tym samym roku Kama, suczka owczarka podhalańskiego z Sieroczyna, zdobyła złoty medal na wystawie w Kościelisku pod Tatrami. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82454) W październiku właścicielka zabrała ją na wystawę światową do Bratysławy. Przyjechało tam ponad 20 tysięcy psów, w tym 24 owczarki podhalańskie. Kama dostała nominację na czempiona Słowacji. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
 ### Kilkaset dziur w lodzie
 
 Zima na początku 2010 roku była długa i mroźna. Jezioro Buszewo zamarzło, a na lodzie leżał śnieg. Wędkarze z Człuchowa bali się, że rybom zabraknie tlenu. Pod śniegiem jest ciemno i rośliny w wodzie przestają go wytwarzać. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
 Przyszło więc wielu wędkarzy. Odśnieżyli duże kawałki lodu, wykuli kilkanaście wielkich dziur i kilkaset mniejszych. Przelewali też wodę, żeby nabrała powietrza. Ryby jeszcze się nie dusiły, ale prezes koła wolał „dmuchać na zimne”. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
+
+### Kiedy ścieżka na Canpol?
+
+Takie pytanie postawiła gazeta w lipcu 2008 roku. O ścieżce dla pieszych i rowerów z Człuchowa do stacji Canpol mówiono już od kilku lat. Miasto miało gotowy projekt, ale nie chciało płacić samo. Wójt gminy Człuchów też był za budową, tylko chciał ścieżki dłuższej, przynajmniej do Jaromierza. Ta do Canpolu, mówił, służyłaby głównie mieszkańcom miasta. Współwłaścicielka stacji żałowała, że nie zbudowano jej rok wcześniej, przy remoncie szosy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82537)
+
+W końcu miasto i gmina zapłaciły za projekt po połowie. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) Budowę wzięła na siebie dyrekcja dróg krajowych. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) Dwa lata wcześniej jej rzecznik mówił, że o pieniądzach nie ma mowy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82537) We wrześniu 2010 roku burmistrz zapewniał, że ścieżka będzie gotowa jeszcze w tym roku. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) W październiku prace już trwały. Ścieżka miała mieć 1874 metry i kosztować ponad 750 tysięcy złotych. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) Czy ją wtedy skończono, nie ustaliliśmy.
 
 ### „A gdzie to jest?”
 
@@ -372,6 +384,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2006** — Bobry na jeziorze Buszewo. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
+**VII 2007** — Gazeta o festynie w Sieroczynie. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
+
+**II 2008** — Świetlica po remoncie. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
+
 **VI 2008** — Nocuje Kozak Walery Popow. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82514)
 
 **III 2009** — Cztery szkielety żołnierzy przy wykopie. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347)
@@ -381,6 +397,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2010** — Wędkarze wykuwają dziury w lodzie na jeziorze Buszewo. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
 **VII 2010** — Gazeta opisuje wieś, w której przybywa domów. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637)
+
+**X 2010** — Trwa budowa ścieżki z Człuchowa do Canpolu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
 ## Liczby, nazwy, osoby
 
@@ -795,6 +813,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Głos Słupski (Głos Koszaliński), nr 117, 27 IV 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) · PL  
    Młodzież z kół ZSMW naprawiała nawierzchnię dróg w Krzemieniewie i Sieroczynie — Tekst rozpoznany maszynowo · XII 2026
+
+88. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251) · PL  
+   S. 10: relacja z festynu w Sieroczynie. Daty zabawy gazeta nie podała. — Tekst rozpoznany maszynowo · XII 2026
+
+89. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+   S. 17, strona gminy Człuchów: pieniądze na internet i remont świetlicy w Sieroczynie. — Tekst rozpoznany maszynowo · XII 2026
+
+90. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493) · PL  
+   S. 7: zdjęcie i koszt świetlicy w Sieroczynie po remoncie, wypowiedź sekretarza gminy. — Tekst rozpoznany maszynowo · XII 2026
+
+91. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82537) · PL  
+   S. 3: spór o ścieżkę z Człuchowa do Canpolu, wypowiedzi burmistrza, wójta i współwłaścicielki stacji. — Tekst rozpoznany maszynowo · XII 2026
+
+92. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) · PL  
+   S. 4: nowe ścieżki rowerowe pod Człuchowem, podział kosztów projektu. — Tekst rozpoznany maszynowo · XII 2026
+
+93. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
+   S. 17: wynik przetargu na ścieżkę do Canpolu, 75 dni na roboty, wypowiedź burmistrza Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) · PL  
+   S. 7: trwa budowa ścieżki od stacji Canpol do stacji Orlen, jej długość i koszt. — Tekst rozpoznany maszynowo · XII 2026
+
+95. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) · PL  
+   S. 7: suczka Kama na światowej wystawie psów w Bratysławie, 8–11 X 2009. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
