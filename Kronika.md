@@ -118,6 +118,12 @@ W grudniu 1885 roku mąż Henriette Gast poszedł do miasta. Ona miała 86 lat
 
 Toruńska gazeta o śmierci Henriette Gast. Niżej wynik spisu ludności w Człuchowie. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_294_138046/page/n1/mode/1up)
 
+### Czterej w domu leśnika
+
+Pod koniec marca 1888 roku czterej mężczyźni wdarli się w nocy do mieszkania leśnika Pollehna. Związali jego żonę, a potem rzucili się na niego. Zatkali mu usta, żeby nie wołał o pomoc, i ciężko go poranili. Wątpiono, czy wyzdrowieje. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_078_153585/page/n1)
+
+Pierwsza wiadomość umieściła napad w Lindenbergu, dzisiejszym Skórzewie. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_078_153585/page/n1) Druga, w tej samej gazecie, w Elbingu, czyli w dzisiejszych Śniatach. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_080_153587/page/n1) Obie osady leżą w lesie koło Sieroczyna. [7](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) Rano 1 kwietnia żandarmi aresztowali dwóch braci z Buschwinkel, ceglarzy. Gazeta nazwała ich „mocno podejrzanymi”. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_080_153587/page/n1) Czy byli winni i czy leśnik wyzdrowiał, nie wiemy.
+
 ### Dwie córki z Saksonii
 
 Latem i jesienią ludzie z tych stron jeździli zarabiać na zachód. W 1888 roku dwie dorosłe siostry z Buschwinkel pracowały przy burakach w Rottmersdorf, w pruskiej prowincji Saksonia. Wróciły z tyfusem plamistym. Do 20 grudnia jedna już nie żyła, a w tym samym domu zachorowało czteroletnie dziecko. [32](https://www.digitale-sammlungen.de/de/view/bsb11465141?page=81) W lutym urząd zapisał, że choroba wygasła i nikt więcej nie umarł. [33](https://www.digitale-sammlungen.de/de/view/bsb11465141?page=201)
@@ -316,6 +322,12 @@ Zima na początku 2010 roku była długa i mroźna. Jezioro Buszewo zamarzło,
 
 Przyszło więc wielu wędkarzy. Odśnieżyli duże kawałki lodu, wykuli kilkanaście wielkich dziur i kilkaset mniejszych. Przelewali też wodę, żeby nabrała powietrza. Ryby jeszcze się nie dusiły, ale prezes koła wolał „dmuchać na zimne”. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
+### Osiem minut za 25 złotych
+
+30 kwietnia 2010 roku gazeta zapowiedziała, że następnego dnia przy stacji Canpol ruszy tor dla gokartów. Miał być największy w okolicy. Okrążenie miało mieć około pięciuset metrów, a zabezpieczać je miało osiem tysięcy opon. Na początek przygotowano pięć gokartów. Rozpędzały się do 60–70 kilometrów na godzinę. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624)
+
+Pierwsze osiem minut jazdy miało kosztować w dzień powszedni 25 złotych. Dla dzieci od czterech do ośmiu lat były wolniejsze gokarty, o pięć złotych tańsze. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624) Relacji z otwarcia nie znaleźliśmy.
+
 ### Ścieżka do stacji Canpol
 
 „Kiedy ścieżka na Canpol?”, pytała gazeta w lipcu 2008 roku. O ścieżce dla pieszych i rowerów z Człuchowa do stacji Canpol mówiono już od kilku lat. Miasto miało gotowy projekt, ale nie chciało płacić samo. Wójt gminy Człuchów też był za budową, tylko chciał ścieżki dłuższej, przynajmniej do Jaromierza. Ta do Canpolu, mówił, służyłaby głównie mieszkańcom miasta. Współwłaścicielka stacji żałowała, że nie zbudowano jej rok wcześniej, przy remoncie szosy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82537)
@@ -327,6 +339,16 @@ W końcu miasto i gmina zapłaciły za projekt po połowie. [92](https://bibli
 W styczniu 2021 roku do zwierzyńca Canpolu przyjechały dwa lwy, Ryta i Torko. Miały 14 i 7 lat. Torka odebrano cyrkowi w Hiszpanii, a Rytę hodowcy z Francji, który tresował zwierzęta i chciał je sprzedawać cyrkom. Od listopada 2018 roku żyły razem pod opieką organizacji, która ratuje takie zwierzęta. Ktoś wyrwał im kiedyś pazury i widać było, że je bito. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72690)
 
 Na początku lutego gazeta opisała ich pierwsze spacery po śniegu. Torko brodził w nim bez kłopotu, „byle zaraz wrócić do domu pod kaloryfer”, jak mówiła współwłaścicielka. Ryta szukała suchych ścieżek. Kiedy będzie można je oglądać, właściciele jeszcze nie wiedzieli. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72690)
+
+### „Protest Sieroczyn”
+
+Człuchów ma dostać obwodnicę. We wrześniu 2021 roku projektanci pokazali w [Rychnowach](https://adamzorib.github.io/rychnowy/) pięć możliwych tras. Wszystkie biegły blisko Sieroczyna. Na spotkanie przyszło ponad 150 osób, a najgłośniej mówili mieszkańcy Sieroczyna. Mówili, że jedna z tras przecina ich wieś na pół. Przynieśli więc własną, dwa kilometry dalej. Miała omijać torfowiska, stanowiska archeologiczne i gniazda czajek nad jeziorem Buszewo. [107](https://weekendfm.pl/?n=93177)
+
+W styczniu 2022 roku większość posesji we wsi była oznakowana na znak protestu. Mieszkańcy zgadzali się tylko na trasę fioletową, która omijała Sieroczyn. Mieli żal do wójta, że nie odrzucił pozostałych. Wójt odpowiadał, że nie ma trasy, która zadowoli wszystkich. [108](https://weekendfm.pl/?n=95170) Niedługo potem on i przewodniczący protestu podali sobie ręce na sesji rady gminy. [109](https://weekendfm.pl/?n=95409)
+
+W marcu 2023 roku gdańscy drogowcy polecili trasę jasnoniebieską, najkrótszą, 19 kilometrów. Ma przejść między Człuchowem a Sieroczynem. [110](https://weekendfm.pl/?n=106036) Fioletowa wypadła najlepiej w ocenie spraw społecznych, ale była najdłuższa, 29 kilometrów. „Walka trwa”, mówił przewodniczący protestu. [110](https://weekendfm.pl/?n=106036) [111](https://weekendfm.pl/?n=106041) W grudniu 2025 roku radio podało, że mieszkańcy zażądali w piśmie, żeby przerwać prace. [112](https://weekendfm.pl/?n=123586)
+
+We wrześniu 2026 roku ogłoszono, że obwodnica ma już decyzję środowiskową. Wydał ją wójt gminy Człuchów. [113](https://radiogdansk.pl/wiadomosci/region/kaszuby/2026/09/07/jest-decyzja-srodowiskowa-dla-obwodnicy-czluchowa/) We wniosku drogowcy wskazali tę samą trasę, razem z obejściem Jaromierza. [114](https://www.gov.pl/web/gddkia-gdansk/zielone-swiatlo-dla-obwodnicy-czluchowa) Budowę zaplanowano na lata 2028–2031. [113](https://radiogdansk.pl/wiadomosci/region/kaszuby/2026/09/07/jest-decyzja-srodowiskowa-dla-obwodnicy-czluchowa/)
 
 ### Sołtyska i nowe domy
 
@@ -365,6 +387,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1885** — Henriette Gast zamarza w miejskim lesie. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_294_138046/page/n1/mode/1up)
 
 **1887** — Dziewięćdziesięcioro uczniów w jednej klasie. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+**III 1888** — Napad na leśnika Pollehna. 1 kwietnia żandarmi aresztują dwóch podejrzanych z Buschwinkel. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_078_153585/page/n1) [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_080_153587/page/n1)
 
 **XII 1888** — Tyfus plamisty przywieziony z Saksonii. [32](https://www.digitale-sammlungen.de/de/view/bsb11465141?page=81)
 
@@ -432,11 +456,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 2010** — Wędkarze wykuwają dziury w lodzie na jeziorze Buszewo. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
+**30 IV 2010** — Gazeta zapowiada otwarcie toru dla gokartów. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624)
+
 **VII 2010** — Gazeta opisuje wieś, w której przybywa domów. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637)
 
 **X 2010** — Trwa budowa ścieżki z Człuchowa do Canpolu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
 
 **I 2021** — Do zwierzyńca przyjeżdżają lwy Ryta i Torko. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72690)
+
+**28 IX 2021** — Mieszkańcy pokazują w Rychnowach własną trasę obwodnicy. [107](https://weekendfm.pl/?n=93177)
+
+**21 III 2023** — Drogowcy polecają trasę między Człuchowem a Sieroczynem. [110](https://weekendfm.pl/?n=106036)
 
 **koniec 2025** — W sołectwie jest 318 mieszkańców. [1](https://pl.wikipedia.org/wiki/Sieroczyn)
 
@@ -901,6 +931,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [„Głos Dziennik Pomorza”, 6–7 II 2021](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72690) · PL  
    S. 4: Sylwia Lis, „Lwy były bite i maltretowane. Trafiły do prywatnego zoo”. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [„Thorner Presse”, nr 78, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_078_153585/page/n1) · DE  
+   S. 2, wiadomość z powiatu z 29 marca: napad na leśnika Pollehna w Lindenbergu. — Odczyt ze skanu · XII 2026
+
+105. [„Thorner Presse”, nr 80, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_080_153587/page/n1) · DE  
+   S. 2, wiadomość z Człuchowa z 1 kwietnia: aresztowanie braci Berg z Buschwinkel. Leśnik nazywa się tu Polehn, a miejsce Elbing. — Odczyt ze skanu · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624) · PL  
+   „Otwierają tor kartingowy”: tor przy stacji Canpol w Sieroczynie, ceny i gokarty. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Radio Weekend FM, 29 IX 2021](https://weekendfm.pl/?n=93177) · PL  
+   Spotkanie w Rychnowach 28 września: pięć tras obwodnicy i własna propozycja mieszkańców Sieroczyna. — Strona internetowa · XII 2026
+
+108. [Radio Weekend FM, 19 I 2022](https://weekendfm.pl/?n=95170) · PL  
+   Reportaż: „Protest Sieroczyn”, oznakowane posesje, żal do wójta i jego odpowiedź. — Strona internetowa · XII 2026
+
+109. [Radio Weekend FM, 1 II 2022](https://weekendfm.pl/?n=95409) · PL  
+   Przewodniczący protestu i wójt podają sobie ręce na sesji rady gminy. — Strona internetowa · XII 2026
+
+110. [Radio Weekend FM, 21 III 2023](https://weekendfm.pl/?n=106036) · PL  
+   Rekomendacja dla wariantu W1, jasnoniebieskiego. Opis trasy i kryteria oceny. — Strona internetowa · XII 2026
+
+111. [Radio Weekend FM, 22 III 2023](https://weekendfm.pl/?n=106041) · PL  
+   Wójt i przewodniczący protestu komentują wybór trasy. — Strona internetowa · XII 2026
+
+112. [Radio Weekend FM, 17 XII 2025](https://weekendfm.pl/?n=123586) · PL  
+   „Protest Sieroczyn” żąda w piśmie zaprzestania prac przy obwodnicy. — Strona internetowa · XII 2026
+
+113. [Radio Gdańsk, 7 IX 2026](https://radiogdansk.pl/wiadomosci/region/kaszuby/2026/09/07/jest-decyzja-srodowiskowa-dla-obwodnicy-czluchowa/) · PL  
+   Decyzja środowiskowa dla obwodnicy Człuchowa, przetarg i planowane lata budowy. — Strona internetowa · XII 2026
+
+114. [Generalna Dyrekcja Dróg Krajowych i Autostrad, oddział w Gdańsku, „Zielone światło dla obwodnicy Człuchowa”](https://www.gov.pl/web/gddkia-gdansk/zielone-swiatlo-dla-obwodnicy-czluchowa) · PL  
+   We wniosku wskazano wariant W1 z obwodnicą Jaromierza. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
