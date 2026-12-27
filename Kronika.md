@@ -90,6 +90,10 @@ Latem 1866 roku Prusy biły się z Austrią. 3 lipca pod Sadową rozegrała si
 
 Dzieci chodziły na początku do szkoły w mieście. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) O nauczyciela dla Buschwinkel postarał się ksiądz Jan Thiede. Proboszczem w Człuchowie był do 1867 roku. Nauczyciel przyszedł więc najpewniej około 1868 roku, ale dokładnej daty nie znamy. [22](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
+### Trzysta funtów nasion
+
+W marcu 1869 roku urząd w Kwidzynie ogłosił w gazecie, że sprzedaje nasiona sosny. Dla własnych lasów miał ich już dosyć. Pochodziły z pięciu państwowych suszarni, gdzie suszono szyszki, aż wypadły z nich nasiona. Jedna z nich była w Lindenbergu, dzisiejszym Skórzewie koło Sieroczyna. Miała na sprzedaż około trzystu funtów, czyli mniej więcej sto pięćdziesiąt kilogramów. Funt kosztował dwanaście srebrnych groszy. Zamówienia przyjmował nadleśniczy Furbach. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603635/page/n1) Później miał majątek w [Stołcznie](https://adamzorib.github.io/stolczno/#furbach). [116](https://archive.org/details/dlibra.bibliotekaelblaska.pl.015.16456240/page/n4)
+
 ## 1871–1918 · Mała wieś w gazetach
 
 ### Dziewięćdziesięcioro w jednej klasie
@@ -375,6 +379,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1868** — Podręcznik podaje 39 domów i 321 mieszkańców. [21](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up)
 
 **Około 1868** — Wieś dostaje nauczyciela. [22](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+**III 1869** — Suszarnia w dzisiejszym Skórzewie sprzedaje nasiona sosny. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603635/page/n1)
 
 **19 XI 1875** — Nauczyciel Semrau dostaje posadę na stałe. [24](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=62)
 
@@ -686,7 +692,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 21. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868, s. 128–129, nr 39](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) · DE  
    Kolonia miejska: 93 budynki, 39 domów, 321 mieszkańców. — Odczyt ze skanu · XII 2026
 
-22. [Ks. K. Kościński o parafii człuchowskiej, Roczniki Towarzystwa Naukowego w Toruniu, t. 14, 1907, s. 150](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+22. [K. Kościński o parafii człuchowskiej, Roczniki Towarzystwa Naukowego w Toruniu, t. 14, 1907, s. 150](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
    Ks. Jan Thiede i nauczyciel dla wsi Buschwinkel w 1868 r. (obraz 156). — Odczyt ze skanu · XII 2026
 
 23. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=497) · DE  
@@ -965,6 +971,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 114. [Generalna Dyrekcja Dróg Krajowych i Autostrad, oddział w Gdańsku, „Zielone światło dla obwodnicy Człuchowa”](https://www.gov.pl/web/gddkia-gdansk/zielone-swiatlo-dla-obwodnicy-czluchowa) · PL  
    We wniosku wskazano wariant W1 z obwodnicą Jaromierza. — Strona internetowa · XII 2026
 
+115. [„Danziger Zeitung”, nr 5372, 25 III 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603635/page/n1) · DE  
+   Ogłoszenie rejencji w Kwidzynie z 17 marca: nasiona sosny z pięciu państwowych suszarni, wśród nich Lindenberg i nadleśniczy Furbach. — Odczyt ze skanu · XII 2026
+
+116. [Altpreußische Zeitung (Elbląg), nr 15, 18 I 1896, dodatek](https://archive.org/details/dlibra.bibliotekaelblaska.pl.015.16456240/page/n4) · DE  
+   Wiadomość z Człuchowa z 15 stycznia: zmarł Eugen Furbach, właściciel Stołczna, dawniej nadleśniczy w Zanderbrück i Lindenbergu. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1933–1945 i o początkach kolonii wiemy bardzo mało. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1933–1945 i o początkach kolonii wiemy bardzo mało. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Sieroczyna, w: Ziemia Czarne, https://adamzorib.github.io/sieroczyn/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
