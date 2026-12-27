@@ -322,6 +322,12 @@ Przyszło więc wielu wędkarzy. Odśnieżyli duże kawałki lodu, wykuli kilkan
 
 W końcu miasto i gmina zapłaciły za projekt po połowie. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) Budowę wzięła na siebie dyrekcja dróg krajowych. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82636) Dwa lata wcześniej jej rzecznik mówił, że o pieniądzach nie ma mowy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82537) We wrześniu 2010 roku burmistrz zapewniał, że ścieżka będzie gotowa jeszcze w tym roku. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) W październiku prace już trwały. Ścieżka miała mieć 1874 metry i kosztować ponad 750 tysięcy złotych. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650) Czy ją wtedy skończono, nie ustaliliśmy.
 
+### Lwy na śniegu
+
+W styczniu 2021 roku do zwierzyńca Canpolu przyjechały dwa lwy, Ryta i Torko. Miały 14 i 7 lat. Torka odebrano cyrkowi w Hiszpanii, a Rytę hodowcy z Francji, który tresował zwierzęta i chciał je sprzedawać cyrkom. Od listopada 2018 roku żyły razem pod opieką organizacji, która ratuje takie zwierzęta. Ktoś wyrwał im kiedyś pazury i widać było, że je bito. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72690)
+
+Na początku lutego gazeta opisała ich pierwsze spacery po śniegu. Torko brodził w nim bez kłopotu, „byle zaraz wrócić do domu pod kaloryfer”, jak mówiła współwłaścicielka. Ryta szukała suchych ścieżek. Kiedy będzie można je oglądać, właściciele jeszcze nie wiedzieli. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72690)
+
 ### Sołtyska i nowe domy
 
 Beata Babut została sołtyską w 2007 roku. Na początku słyszała pytanie: „Sieroczyn? A gdzie to jest?” Do lata 2010 roku powstało jedenaście nowych budynków. Koło gospodyń miało 26 członkiń, a na Zielone Świątki bawiło się tu 400 osób. W całym sołectwie mieszkało wtedy około dwustu. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637)
@@ -429,6 +435,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2010** — Gazeta opisuje wieś, w której przybywa domów. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637)
 
 **X 2010** — Trwa budowa ścieżki z Człuchowa do Canpolu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82650)
+
+**I 2021** — Do zwierzyńca przyjeżdżają lwy Ryta i Torko. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72690)
 
 **koniec 2025** — W sołectwie jest 318 mieszkańców. [1](https://pl.wikipedia.org/wiki/Sieroczyn)
 
@@ -890,6 +898,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [„Głos Koszaliński”, nr 147 (5190), 10 VI 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69770) · PL  
    S. 3: „Przyjaciele dzieci”, finał akcji w Koszalinie. Zwycięzca jest tu „z Człuchowa”. — Tekst rozpoznany maszynowo · XII 2026
+
+103. [„Głos Dziennik Pomorza”, 6–7 II 2021](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72690) · PL  
+   S. 4: Sylwia Lis, „Lwy były bite i maltretowane. Trafiły do prywatnego zoo”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
